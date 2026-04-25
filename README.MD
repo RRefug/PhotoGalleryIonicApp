@@ -32,3 +32,12 @@ install necessary Capacitor Plugins to make the app's native functionality work.
 ### PWA Elements
 Some capacitor plugins, including the Camera API, provide the web-based functionality and UI via the Ionic PWA Elements Library. 
 Separate Dependency, so install it next. 
+
+
+### TO RUN
+Only using Windows right now. :)
+
+Steps:
+1. Go inside the ionic directory with the CLI command: cd photo-gallery
+2. Then use the ionic command within the ionic directory: ionic serve
+
